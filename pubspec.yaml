@@ -1,0 +1,9 @@
+name: music_album_catalog
+description: Music album catalog — Dart laboratory 4, variant 8.
+version: 0.1.0
+publish_to: none
+environment:
+  sdk: ">=3.13.0 <4.0.0"
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.0

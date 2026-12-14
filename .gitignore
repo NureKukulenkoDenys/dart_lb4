@@ -1,0 +1,8 @@
+.dart_tool/
+build/
+.env
+.env.*
+data/catalog.json
+docs/verification/
+*.exe
+__pycache__/
