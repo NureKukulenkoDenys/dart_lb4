@@ -1,7 +1,8 @@
+import 'dart:io';
+
 import 'package:music_album_catalog/music_album_catalog.dart';
 
-/// Демонструє модель альбому.
-void main() {
-  final album = Album.fromCsv('Nirvana;Nevermind;1991;DGC;12;49');
-  print(album.toJson());
+/// Передає аргументи бібліотеці та встановлює код завершення процесу.
+Future<void> main(List<String> args) async {
+  exitCode = await runCli(args);
 }
